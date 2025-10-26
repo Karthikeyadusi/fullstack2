@@ -21,7 +21,7 @@ const Dashboard = () => {
   // Fetch internships with token
   const fetchInternships = async (token) => {
     try {
-      const res = await fetch("http://localhost:5000/api/internships", {
+      const res = await fetch("https://fullstack2-9ldj.onrender.com/api/internships", {
         method: "GET",
         headers: {
           "Content-Type": "application/json",

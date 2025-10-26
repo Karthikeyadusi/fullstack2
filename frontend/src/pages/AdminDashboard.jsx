@@ -7,7 +7,7 @@ const AdminDashboard = () => {
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        const res = await axios.get("http://localhost:5000/api/admin/stats");
+        const res = await axios.get("https://fullstack2-9ldj.onrender.com/api/admin/stats");
         setStats(res.data || []); // Ensure it's always an array
       } catch (err) {
         console.error("Error fetching stats:", err);
