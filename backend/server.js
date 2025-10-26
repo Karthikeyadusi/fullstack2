@@ -18,6 +18,16 @@ mongoose.connect(process.env.MONGO_URI, {
 // Models
 const Internship = require("./models/Internship");
 
+// Import route files
+const authRoutes = require('./routes/auth');
+const adminRoutes = require('./routes/admin');
+const internshipRoutes = require('./routes/internships');
+
+// Register routes
+app.use('/api/auth', authRoutes);
+app.use('/api/admin', adminRoutes);
+app.use('/api/internships', internshipRoutes);
+
 // Routes
 app.get("/api/internships", async (req, res) => {
   try {
