@@ -1,0 +1,19 @@
+.profile-container {
+  background-color: #eaf4ff;
+  padding: 50px;
+  width: 500px;
+  margin: 60px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profile-container h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.profile-container p {
+  color: #6c757d;
+  line-height: 1.5;
+}
