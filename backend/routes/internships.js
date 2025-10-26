@@ -1,5 +1,5 @@
-import express from "express";
-import Internship from "../models/Internship.js";
+const express = require("express");
+const Internship = require("../models/Internship");
 
 const router = express.Router();
 
@@ -35,4 +35,4 @@ router.post("/", async (req, res) => {
   }
 });
 
-export default router;
+module.exports = router;
